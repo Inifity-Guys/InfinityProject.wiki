@@ -5,4 +5,5 @@ Saltarse este paso si la organización está creada y quieres crear el repositor
 ### 2. Crear una organizacion
 ### 3. Importar el repositorio de tu cuenta dentro de la organizacion
 ### 4. Configurar los permisos de cada persona de la organización
-### 5. Crear Wiki
+### 5. Crear Wiki o páginas de Wiki
+Dentro de la Wiki podemos crear varias páginas a parte de la principal (Home), y en la barra de la derecha puedes ver todas las páginas de la wiki creadas.
